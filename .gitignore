@@ -1,0 +1,10 @@
+# Dados gerados automaticamente
+n8n_data/
+waha/sessions/
+
+# Credenciais
+waha/.env
+
+# Sistema
+.DS_Store
+Thumbs.db

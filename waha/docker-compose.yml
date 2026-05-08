@@ -1,0 +1,11 @@
+services:
+  waha:
+    image: devlikeapro/waha
+    container_name: waha
+    env_file:
+      - .env
+    volumes:
+      - ./sessions:/app/.sessions
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
